@@ -1,0 +1,51 @@
+# User data
+notes.json
+
+# Browser data
+chrome-debug-profile/
+chrome-user-data/
+
+# Debug files
+debug_*.html
+debug_*.png
+*_context.txt
+
+# .contextignore
+.contextignore
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Standard Python exclusions
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# OS artifacts
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
